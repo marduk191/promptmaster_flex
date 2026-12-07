@@ -4,7 +4,7 @@ A prompting skill for modern diffusion models, built on Guyanonymous' Wildcards 
 
 ## What this project is
 
-A Hermes skill (`wildcard-prompt-forge`) that turns a plain request like
+A Hermes skill (`promptmaster-flex`) that turns a plain request like
 "make an image of a duck with moss-image" into a **finished, model-appropriate
 prompt** by searching the 198,080-list wildcard corpus and expanding the
 matches into a single caption.
@@ -15,7 +15,7 @@ matches into a single caption.
 
 | Path | Purpose |
 |---|---|
-| `skill/` | The skill source. Installed to `L:/hermes/home/skills/wildcard-prompt-forge/`. |
+| `skill/` | The skill source. Installed to `L:/hermes/home/skills/promptmaster-flex/`. |
 | `reference_wildcards/` | Local clone of the wildcards repo (read-only reference + runtime data source). |
 | `evals/` | Eval prompts, expectations, and graded outputs. |
 | `scripts/` | Dev-only helpers (build/install/verify). Not part of the installed skill. |

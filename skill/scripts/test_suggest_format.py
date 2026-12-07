@@ -1,5 +1,5 @@
 import sys
-sys.path.insert(0, r"L:/hermes/home/skills/wildcard-prompt-forge/scripts")
+sys.path.insert(0, r"L:/hermes/home/skills/promptmaster-flex/scripts")
 from wildcard_search import suggest_for_subject, load_index
 
 index = load_index(r"L:/hermes/home/cache/scratch/wildcard_index.json")

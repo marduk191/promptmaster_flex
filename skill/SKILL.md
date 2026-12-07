@@ -1,5 +1,5 @@
 ---
-name: wildcard-prompt-forge
+name: promptmaster-flex
 version: "1.0.0"
 description: "Generate model-appropriate prompts from Guyanonymous Wildcards 2027 for modern diffusion models (MOSS-Image, Krea 2, MiniMax H3, Z-Image, FLUX, Qwen, SDXL, etc.)"
 author: marduk191
@@ -8,7 +8,7 @@ tags: [diffusion, prompting, wildcards, moss-image, krea2, minimax, comfyui]
 requires: [python3, rg]
 ---
 
-# Wildcard Prompt Forge
+# Promptmaster Flex
 
 A Hermes skill that turns a casual request like
 > **make an image of a duck with moss-image**

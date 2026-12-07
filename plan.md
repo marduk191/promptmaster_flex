@@ -1,4 +1,4 @@
-# Plan — wildcard-prompt-forge
+# Plan — promptmaster-flex
 
 ## Goal
 
@@ -70,7 +70,7 @@ separate step.
 | 7 | Write `SKILL.md` | done |
 | 8 | Write `references/models.md` (per-model profiles) | done |
 | 9 | Write `references/wildcards.md` (corpus map + selection guide) | done |
-| 10 | Install to `L:/hermes/home/skills/wildcard-prompt-forge/` | done |
+| 10 | Install to `L:/hermes/home/skills/promptmaster-flex/` | done |
 | 11 | Verify: resolver, search, end-to-end prompts, LF endings | done |
 | 12 | Evals | done |
 

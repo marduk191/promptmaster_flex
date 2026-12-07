@@ -1,6 +1,6 @@
 # Model Prompting Profiles
 
-Authoritative per-model prompting rules for the wildcard-prompt-forge skill.
+Authoritative per-model prompting rules for the promptmaster-flex skill.
 Sources: ComfyUI workflow template markdown notes, vendor documentation, and
 community best-practice guides.
 

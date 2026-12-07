@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""Hermes skill entry point for wildcard-prompt-forge.
+"""Hermes skill entry point for promptmaster-flex.
 
 This module provides the `generate_prompt` function that Hermes can call
 to generate model-appropriate prompts from the Guyanonymous Wildcards 2027 corpus.
@@ -164,7 +164,7 @@ def generate_prompt(
 # CLI for direct testing
 if __name__ == "__main__":
     import argparse
-    ap = argparse.ArgumentParser(description="wildcard-prompt-forge skill CLI")
+    ap = argparse.ArgumentParser(description="promptmaster-flex skill CLI")
     ap.add_argument("subject", help="Subject description")
     ap.add_argument("--model", default="moss-image", help="Target model")
     ap.add_argument("--seed", default="42", help="Random seed")
