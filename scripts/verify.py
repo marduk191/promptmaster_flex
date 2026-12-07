@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""Verify wildcard-prompt-forge skill integrity."""
+"""Verify promptmaster-flex skill integrity."""
 
 from __future__ import annotations
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""End-to-end eval for wildcard-prompt-forge skill."""
+"""End-to-end eval for promptmaster-flex skill."""
 
 from __future__ import annotations
 
