@@ -43,7 +43,7 @@ git clone https://github.com/Guyanonymous-x/guyanonymous_wildcards_2027.git refe
 
 ```bash
 cd skill
-python wildcard_prompt_forge.py "a man standing in a forest" --model moss-image
+python promptmaster_flex.py "a man standing in a forest" --model moss-image
 ```
 
 ## Trigger
