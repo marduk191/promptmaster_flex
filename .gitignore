@@ -1,0 +1,15 @@
+# Wildcard corpus (~1 GB clone — do not commit)
+reference_wildcards/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Distribution
+dist/
+
+# OS
+.DS_Store
+Thumbs.db
